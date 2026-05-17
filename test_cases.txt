@@ -1,0 +1,24 @@
+MODULE 1: CONCEPT EXPLAINER
+Test: "Explain what a for loop is"
+
+
+MODULE 2: CODE EXAMPLE GENERATOR
+Test: "Show me an example of a while loop"
+
+
+MODULE 3: ERROR DEBUGGER
+Test this broken code:
+def hello()
+    print("Hi")
+
+
+MODULE 4: EXERCISE CREATOR
+Test: "Give me a practice problem about lists"
+
+
+MODULE 5: FEEDBACK PROVIDER
+Test this code:
+def add(a, b):
+    print(a + b)
+
+add(5, 3)
